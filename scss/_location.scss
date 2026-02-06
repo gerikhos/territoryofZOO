@@ -1,0 +1,48 @@
+.location {
+  background: rgb(246, 246, 247);
+}
+.location_wrapper {
+  display: flex;
+  gap: 86px;
+  align-items: center;
+  padding: 56px 0;
+}
+.location_wrapper_right_title {
+  color: rgba(32, 34, 35, 1);
+  font-family: SF Pro Display;
+  font-style: Semibold;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.location_wrapper_right {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 350px;
+}
+.address_metro {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.location_wrapper_value {
+  display: flex;
+}
+.location_wrapper_right_text {
+  color: rgba(32, 34, 35, 1);
+  font-family: SF Pro Text;
+  font-style: Semibold;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0px;
+  text-align: left;
+  margin-bottom: 8px;
+}
+.location_wrapper_right_mobile div{
+  display: flex;
+  gap: 8px;
+}

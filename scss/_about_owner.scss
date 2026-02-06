@@ -1,0 +1,70 @@
+.about_owner_wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.about_owner_left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 597px;
+}
+.about_owner_title {
+  color: rgba(32, 34, 35, 1);
+  font-family: SF Pro Display;
+  font-style: Semibold;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: 0px;
+  text-align: left;
+  margin-bottom: 12px;
+}
+.about_owner_text {
+  color: rgba(32, 34, 35, 1);
+  font-family: SF Pro Text;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.about_owner_li_title {
+  color: rgba(32, 34, 35, 1);
+  font-family: SF Pro Text;
+  font-style: Bold;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 19px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.about_owner_li_text {
+  color: rgba(32, 34, 35, 1);
+  font-family: SF Pro Text;
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.about_owner_ul{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.about_owner_li{
+    padding-left: 13px;
+    position: relative;
+}
+
+.about_owner_li::before{
+  content: ""; 
+  position: absolute; 
+  left: 0; 
+  top: 0; 
+  height: 100%; 
+  border: 2px solid  rgba(152, 198, 205, 1);
+}

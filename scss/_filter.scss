@@ -1,0 +1,26 @@
+.filter{
+    background-color: rgba(246, 246, 247, 1);
+}
+.filter_wrapper{
+    display: flex;
+    justify-content: space-between;
+    padding: 24px 0 118px;
+}
+.filter_item{
+    display: flex;
+    background-color: rgba(255, 255, 255, 1);
+    flex: 0 0 214px;
+    align-items: center;
+    gap: 16px;
+    border-radius: 5px;
+}
+.filter_item_p{
+    color: rgba(32, 34, 35, 1);
+font-family: SF Pro Text;
+font-style: Semibold;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+letter-spacing: 0px;
+text-align: left;
+}

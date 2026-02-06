@@ -1,0 +1,18 @@
+@font-face {
+    font-family: SF Pro Text;
+    src: url(../fonts/SFProText-Medium.ttf);
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: SF Pro Display;
+    src: url(../fonts/SF-Pro-Display-Semibold.otf);
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: SF Pro Text;
+    src: url(../fonts/SFProText-Semibold.ttf);
+    font-weight: 700;
+    font-style: normal;
+}

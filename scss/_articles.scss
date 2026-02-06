@@ -1,0 +1,94 @@
+.articles {
+  background: rgb(246, 246, 247);
+  padding-bottom: 56px;
+}
+.articles_top_title {
+  color: rgba(32, 34, 35, 1);
+  font-family: SF Pro Display;
+  font-style: Semibold;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: 0px;
+  text-align: left;
+  margin-bottom: 28px;
+}
+.articles_wrapper_top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.articles_wrapper_center{
+  display: flex;
+  justify-content: space-between;
+}
+.aricles_wrapper_bottom{
+  display: flex;
+  justify-content: center;
+}
+.article_card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 370px;
+  background-color: rgba(255, 255, 255, 1);
+  padding: 16px;
+  gap: 16px;
+  border-radius: 5px;
+}
+.article_card_title {
+  color: rgba(32, 34, 35, 1);
+  font-family: SF Pro Text;
+  font-style: Bold;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 0px;
+  text-align: left;
+  margin-bottom: 6px;
+}
+.article_card_text {
+  color: rgba(32, 34, 35, 1);
+  font-family: SF Pro Text;
+  font-style: Regular;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 17px;
+  letter-spacing: 0px;
+  text-align: left;
+  margin-bottom: 16px;
+}
+.article_card_bottom {
+  display: flex;
+  justify-content: space-between;
+}
+.article_card_time {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.article_card_date {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.article_card_time_text {
+  color: rgba(140, 145, 150, 1);
+  font-family: SF Pro Text;
+  font-style: Regular;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.article_card_date_text {
+  color: rgba(140, 145, 150, 1);
+  font-family: SF Pro Text;
+  font-style: Regular;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0px;
+  text-align: left;
+}

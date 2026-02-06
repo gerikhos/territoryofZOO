@@ -1,0 +1,91 @@
+.footer {
+  padding: 16px 0;
+}
+.footer_wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.footer_top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+.footer_logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.footer_logo_p {
+  color: rgba(32, 34, 35, 1);
+  font-family: SF Pro Text;
+  font-style: Bold;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 0px;
+  text-align: left;
+  text-transform: uppercase;
+}
+.footer_logo_p span {
+  color: rgba(0, 128, 96, 1);
+}
+.footer_navigation_ul {
+  display: flex;
+  max-width: 350px;
+  justify-content: space-between;
+  width: 100%;
+}
+.footer_navigation_li {
+  color: rgba(32, 34, 35, 1);
+  font-family: SF Pro Text;
+  font-style: Medium;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.footer_wrapper hr {
+  border: 1px solid rgba(210, 213, 216, 1);
+}
+.footer_center {
+  display: flex;
+  justify-content: space-between;
+}
+.footer_phone {
+  display: flex;
+  gap: 8px;
+}
+.footer_schedule {
+  display: flex;
+}
+.footer_bottom {
+  display: flex;
+  justify-content: space-between;
+}
+.about_designer {
+  color: rgba(140, 145, 150, 1);
+  font-family: SF Pro Text;
+  font-style: Regular;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+.about_designer span {
+  color: rgba(44, 110, 203, 1);
+  cursor: pointer;
+}
+.footer_copyright {
+  color: rgba(140, 145, 150, 1);
+  font-family: SF Pro Text;
+  font-style: Regular;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0px;
+  text-align: left;
+}

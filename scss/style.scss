@@ -1,0 +1,19 @@
+@use "./header";
+@use "./filter";
+@use "./about";
+@use "./popular";
+@use "./new";
+@use "./popular_brands";
+@use "./feedback";
+@use "./articles";
+@use "./about_owner";
+@use "./location";
+@use "./footer";
+
+
+.container{
+    max-width: 1190px;
+    width: 100%;
+    padding: 0 10px;
+    margin: 0 auto;
+}
